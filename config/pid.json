@@ -1,0 +1,8 @@
+{
+  "kp": 45.0,
+  "ki": 5.0,
+  "kd": 2.0,
+  "deriv_filter_tau": 0.02,
+  "output_limits": [-15.0, 15.0],
+  "integral_limits": [-0.5, 0.5]
+}
